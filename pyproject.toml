@@ -1,0 +1,37 @@
+[project]
+name = "video-segmentation"
+description = "A ComfyUI custom node for automatic video scene segmentation using TransNetV2."
+version = "1.0.0"
+license = {file = "LICENSE"} 
+# classifiers = [
+#     # For OS-independent nodes (works on all operating systems)
+#     "Operating System :: OS Independent",
+#
+#     # OR for OS-specific nodes, specify the supported systems:
+#     "Operating System :: Microsoft :: Windows",  # Windows specific
+#     "Operating System :: POSIX :: Linux",  # Linux specific
+#     "Operating System :: MacOS",  # macOS specific
+#
+#     # GPU Accelerator support. Pick the ones that are supported by your extension.
+#     "Environment :: GPU :: NVIDIA CUDA",    # NVIDIA CUDA support
+#     "Environment :: GPU :: AMD ROCm",       # AMD ROCm support
+#     "Environment :: GPU :: Intel Arc",      # Intel Arc support
+#     "Environment :: NPU :: Huawei Ascend",  # Huawei Ascend support
+#     "Environment :: GPU :: Apple Metal",    # Apple Metal support
+# ]
+
+dependencies = ["numpy>=1.19.0", "pillow>=8.0.0", "transnetv2-pytorch", "tensorflow>=2.1.0,<3.0.0", "opencv-python>=4.5.0", "ffmpeg-python>=0.2.0", "# TransNetV2 Model Weights", "# The model weights need to be downloaded separately from:", "# https://huggingface.co/MiaoshouAI/transnetv2-pytorch-weights"]
+
+[project.urls]
+Repository = "https://github.com/miaoshouai/ComfyUI-Video-Segmentation"
+#  Used by Comfy Registry https://registry.comfy.org
+Documentation = "https://github.com/miaoshouai/ComfyUI-Video-Segmentation/wiki"
+"Bug Tracker" = "https://github.com/miaoshouai/ComfyUI-Video-Segmentation/issues"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "ComfyUI-Video-Segmentation"
+Icon = ""
+includes = [] 
+# "requires-comfyui" = ">=1.0.0"  # ComfyUI version compatibility
+
